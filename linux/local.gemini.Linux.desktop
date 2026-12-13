@@ -1,0 +1,27 @@
+[Desktop Entry]
+Type=Application
+Name=Gemini Linux
+Comment=Unofficial port of Gemini Desktop
+Comment[ru]=Неофициальный порт Gemini Desktop
+Exec=gemini-linux
+Icon=local.gemini.Linux
+Terminal=false
+StartupWMClass=local.gemini.Linux
+Categories=Network;
+Keywords=Google;AI;Chat;
+Actions=Chat;Login;Settings;
+
+[Desktop Action Chat]
+Name=Open Gemini
+Name[ru]=К чату
+Exec=gemini-linux --chat
+
+[Desktop Action Login]
+Name=Sign in
+Name[ru]=Войти в Google
+Exec=gemini-linux --login
+
+[Desktop Action Settings]
+Name=Settings
+Name[ru]=Настройки
+Exec=gemini-linux --open-settings
